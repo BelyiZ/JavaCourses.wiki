@@ -190,7 +190,6 @@ TBD
 
 Пример:
 ```java
-
 class OuterClass
 {
 public OuterClass() {}
