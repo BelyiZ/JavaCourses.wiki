@@ -603,3 +603,7 @@ Java-машина не знает, какие объекты можно клон
 2. https://java-ru-blog.blogspot.com/2019/12/object-methods.html
 3. https://javarush.ru/quests/lectures/questmultithreading.level01.lecture03
 4. https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html
+
+
+
+[Тема 24. Исключения](Тема-24.-Исключения)|[Оглавление](Home)|[Тема 26. Работа с консолью и логами](Тема-26.-Работа-с-консолью-и-логами)
