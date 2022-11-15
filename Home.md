@@ -10,7 +10,7 @@
 
 _Одна тема на один астрономический час (60 минут)_ 
 
-[Example][]:[https://github.com/BelyiZ/JavaCourses/wiki/]
+[Example]:[https://github.com/BelyiZ/JavaCourses/wiki/]
 
 ## Блок 0. Введение
 
